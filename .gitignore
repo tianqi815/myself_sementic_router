@@ -1,0 +1,56 @@
+# ---- Python bytecode / cache ----
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+.env/
+.env.*/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# ---- Logs / temp ----
+*.log
+*.tmp
+*.temp
+
+# ---- Model / large artifacts (keep empty folder only) ----
+local_model/**
+!local_model/.gitkeep
+
+# Common model / tensor file types
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.tflite
+*.pb
+*.h5
+*.npz
+
+# Hugging Face / Transformers caches
+**/.cache/huggingface/
+**/huggingface_cache/
+**/HF_HOME/
+**/TRANSFORMERS_CACHE/
+**/huggingface/
+**/datasets/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/

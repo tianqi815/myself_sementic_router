@@ -1,0 +1,8 @@
+semantic-router[local,qdrant]
+transformers
+torch
+fastapi
+uvicorn[standard]
+python-multipart
+openpyxl
+huggingface-hub
